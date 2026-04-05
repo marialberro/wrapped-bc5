@@ -1,9 +1,9 @@
 # ============================================================
 # CABECERA
 # ============================================================
-# Alumno: Maria Alberro Campo        
-# URL Streamlit Cloud: https://...streamlit.app   ← la pondras al final
-# URL GitHub: https://github.com/...              ← la pondras al final
+# Alumno: María Alberro Campo
+# URL Streamlit Cloud: https://wrapped-bc5-cuovxizqym2e6zdkhlkbul.streamlit.app
+# URL GitHub: https://github.com/marialberro/wrapped-bc5
 
 # ============================================================
 # IMPORTS
